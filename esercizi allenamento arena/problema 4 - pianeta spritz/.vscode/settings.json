@@ -1,0 +1,10 @@
+{
+    "files.associations": {
+        "random": "c",
+        "stdio.h": "c",
+        "type_traits": "c",
+        "stdint-gcc.h": "c",
+        "stdint.h": "c",
+        "inttypes.h": "c"
+    }
+}

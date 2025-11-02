@@ -1,0 +1,1 @@
+gcc -o main main.c insertion_sort.c merge_sort.c quick_sort.c counting_sort.c heap_sort.c

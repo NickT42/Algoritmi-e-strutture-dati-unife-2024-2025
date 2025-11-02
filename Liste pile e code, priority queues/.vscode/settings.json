@@ -1,0 +1,8 @@
+{
+    "files.associations": {
+        "list.h": "c",
+        "stdlib.h": "c",
+        "priority_queue.h": "c",
+        "stdbool.h": "c"
+    }
+}

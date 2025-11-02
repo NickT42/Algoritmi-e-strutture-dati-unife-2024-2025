@@ -1,0 +1,13 @@
+{
+    "files.associations": {
+        "random": "c",
+        "stdio.h": "c",
+        "type_traits": "c",
+        "array": "c",
+        "string_view": "c",
+        "initializer_list": "c",
+        "merge_sort.h": "c",
+        "string.h": "c",
+        "stdlib.h": "c"
+    }
+}

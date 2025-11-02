@@ -1,0 +1,6 @@
+{
+    "files.associations": {
+        "graph_list.h": "c",
+        "stdlib.h": "c"
+    }
+}
